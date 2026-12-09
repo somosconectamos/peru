@@ -101,6 +101,13 @@ ul.clean{margin:0;padding-left:20px}ul.clean li{margin-bottom:8px}
 footer{padding:40px 22px 110px;text-align:center;color:var(--soft);font-size:14px}
 footer .logo{height:26px;margin:0 auto 14px;width:max-content}
 footer a{color:#fff}
+/* reseñas */
+.revs{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 22px;padding:4px 22px 12px;max-width:1240px;margin:0 auto;scrollbar-width:thin}
+.revs .review{flex:0 0 300px;scroll-snap-align:start;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.revs .rec{font-size:12.5px;color:var(--soft)}.revs .rec span{color:var(--or);letter-spacing:2px}
+.revs .review p{font-size:15.5px;margin:0}
+.revs .who-r{font-size:13.5px;color:var(--soft)}.revs .who-r b{color:#fff}
+@media(max-width:700px){.revs .review{flex-basis:82%}}
 /* botón fijo */
 .stick{position:fixed;left:12px;right:12px;bottom:12px;z-index:9;display:flex;justify-content:center;transform:translateY(140%);transition:transform .3s}
 .stick.show{transform:none}
@@ -297,6 +304,23 @@ footer a{color:#fff}
     <p>Cómo? Jugando y mostrando tu lado más genuino. Una experiencia desafiante y divertida de la que seguramente no salís siendo la misma persona.</p>
     <p>Te vamos a pedir que vengas predispuesto/a y flexible a adaptarte a un contexto especial: rodeado/a de montañas, entre ruinas incas y personas que no conocés.</p>
     <p>Si podés entregarte a la experiencia, más allá de tus expectativas, te vas a emocionar tanto como matarte de risa hasta que te duela la panza... pero vos y yo sabemos que todo eso depende de vos.</p>
+  </div>
+</section>
+
+<!-- reseñas -->
+<section class="strip" id="resenas">
+  <div class="in">
+    <h2>Lo que dicen de viajar con nosotros</h2>
+    <div class="bar"></div>
+  </div>
+  <div class="revs" style="margin-top:26px">
+      <div class="review"><div class="rec">¿Lo recomendarías? <span>★★★★★</span></div><p>"Una experiencia hermosa! Marti una genia, desde el minuto uno te sentís parte ❤️ Igual aviso, Marti tiene un problema: es disléxica de números, nunca supo bien cuántas éramos. Jajaja no dejen pasar la oportunidad de viajar con Somos Conectamos"</p><div class="who-r"><b>Ana A.</b> · Mendoza</div></div>
+      <div class="review"><div class="rec">¿Lo recomendarías? <span>★★★★★</span></div><p>"Excelente organización. Las chicas dos seres hermosos y ni que decir de la gente que conocí, fui feliz!"</p><div class="who-r"><b>Claudia S.</b> · Bariloche</div></div>
+      <div class="review"><div class="rec">¿Lo recomendarías? <span>★★★★★</span></div><p>"Fue mi primera experiencia viajando y sin embargo me sentía en familia. La organización, el calor que transmiten Martina y Agustina es increíble. Me gustó mucho viajar con este grupo y estoy completamente seguro que volvería a hacerlo pronto!"</p><div class="who-r"><b>Angel C.</b> · Bariloche & Trevelin</div></div>
+      <div class="review"><div class="rec">¿Lo recomendarías? <span>★★★★★</span></div><p>"La organización, un 10! L@s compis de viaje, un 10! Mi única "queja" es que me resultó corto. Claro que lo recomiendo y que voy a ver a viajar con Conectamos!!"</p><div class="who-r"><b>Cris L.</b> · Bariloche & Trevelin</div></div>
+      <div class="review"><div class="rec">¿Lo recomendarías? <span>★★★★★</span></div><p>"El mejor viaje con desconocidos de la historia de la humanidad! Feliz de haber decidido ir y con ganas de hacer otro viaje así de hermoso! Gracias totales!"</p><div class="who-r"><b>Fabrizio O.</b> · Catamarca</div></div>
+      <div class="review"><div class="rec">¿Lo recomendarías? <span>★★★★★</span></div><p>"Me encantó la sinergia natural que se genera con desconocidos, las personas, las actividades. Agus y Martí las mejores. Lo único que no me gustó fue el sushi jajajaja"</p><div class="who-r"><b>Gisela Y.</b> · Bariloche & Trevelin</div></div>
+      <div class="review"><div class="rec">¿Lo recomendarías? <span>★★★★★</span></div><p>"Recomendable para compartir con desconocidos, experiencia única!! Los lugares elegidos de excursión y de hospedaje fueron únicos, sí lo volvería a repetir."</p><div class="who-r"><b>Brenda M.</b> · Catamarca</div></div>
   </div>
 </section>
 
